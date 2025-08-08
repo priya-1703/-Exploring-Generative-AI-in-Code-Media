@@ -1,0 +1,13 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/(dashboard)/student/page": "app/(dashboard)/student/page.js",
+  "/(dashboard)/staff/page": "app/(dashboard)/staff/page.js",
+  "/api/ai/count/route": "app/api/ai/count/route.js",
+  "/api/notifications/subscribe/route": "app/api/notifications/subscribe/route.js",
+  "/(auth)/login/page": "app/(auth)/login/page.js",
+  "/api/auth/[...nextauth]/route": "app/api/auth/[...nextauth]/route.js",
+  "/api/orders/new-qr/route": "app/api/orders/new-qr/route.js",
+  "/api/orders/route": "app/api/orders/route.js",
+  "/page": "app/page.js",
+  "/api/orders/[id]/route": "app/api/orders/[id]/route.js"
+}
